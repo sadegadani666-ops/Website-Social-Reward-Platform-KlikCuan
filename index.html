@@ -1,1 +1,129 @@
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+<title>KlikCuan - Social Reward Platform</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#071426;color:white}
+header{padding:18px 6%;display:flex;align-items:center;justify-content:space-between;background:#0c1b32;border-bottom:1px solid #203957}
+.logo{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:bold}
+.logo-icon{background:#087df5;padding:12px;border-radius:13px}
+.logo small{display:block;color:#299aff;font-size:10px;letter-spacing:3px;margin-top:5px}
+nav a{color:#cbd5e1;text-decoration:none;margin-left:18px;font-size:13px}
+.btn{display:inline-block;background:#087df5;color:white;padding:14px 22px;border-radius:10px;text-decoration:none;font-weight:bold;border:0}
+.hero{padding:85px 7% 65px;background:radial-gradient(ellipse at 90% 20%,#123b67,#071426 65%)}
+.tag{display:inline-block;padding:10px 16px;border:1px solid #15518c;border-radius:30px;color:#65b7ff;font-size:12px;letter-spacing:2px;margin-bottom:28px}
+.hero h1{font-size:clamp(36px,7vw,65px);max-width:750px;line-height:1.12;margin-bottom:22px}
+.hero h1 span{color:#299aff}
+.hero p{color:#aabbd0;font-size:17px;line-height:1.8;max-width:600px;margin-bottom:30px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap}
+.secondary{background:#fff;color:#14243b}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding:25px 7%}
+.stat{background:#10233c;border:1px solid #203957;border-radius:14px;padding:22px;text-align:center}
+.stat strong{font-size:23px;color:#45a6ff}
+.stat p{font-size:12px;color:#aabbd0;margin-top:8px}
+section{padding:55px 7%}
+.section-title{text-align:center;font-size:30px;margin-bottom:12px}
+.subtitle{text-align:center;color:#9eafc5;margin-bottom:32px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#10233c;border:1px solid #23415f;padding:25px;border-radius:15px}
+.card .emoji{font-size:32px;margin-bottom:17px}
+.card h3{margin-bottom:10px}
+.card p{color:#aabbd0;line-height:1.7;font-size:14px}
+.cta{text-align:center;background:linear-gradient(120deg,#0d3b70,#10233c);border-radius:18px;padding:40px 20px}
+.cta p{color:#c1d1e3;margin:15px 0 25px}
+footer{text-align:center;padding:30px;color:#8395aa;border-top:1px solid #203957;font-size:13px}
+@media(max-width:650px){
+nav{display:none}
+.cards{grid-template-columns:1fr}
+.stats{gap:8px;padding:18px 4%}
+.stat{padding:15px 5px}
+.stat strong{font-size:19px}
+.hero{padding:65px 6%}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">
+<div class="logo-icon">K</div>
+<div>KlikCuan<small>SOCIAL REWARD</small></div>
+</div>
+<nav>
+<a href="#layanan">Layanan</a>
+<a href="#reward">Reward</a>
+<a href="#tentang">Tentang</a>
+</nav>
+<a class="btn" href="#daftar">Daftar Gratis</a>
+</header>
+<main>
+<div class="hero">
+<div class="tag">● SOCIAL REWARD PLATFORM INDONESIA</div>
+<h1>Aktivitas digitalmu bisa menjadi <span>cuan nyata.</span></h1>
+<p>Kerjakan micro-task, gunakan layanan sosial media, dan pantau reward melalui satu platform digital yang praktis dan transparan.</p>
+<div class="buttons">
+<a class="btn" href="#daftar">Mulai Sekarang →</a>
+<a class="btn secondary" href="#layanan">Jelajahi Layanan</a>
+</div>
+</div>
+<div class="stats">
+<div class="stat"><strong>24/7</strong><p>Akses Platform</p></div>
+<div class="stat"><strong>3+</strong><p>Jenis Layanan</p></div>
+<div class="stat"><strong>1</strong><p>Platform Terpadu</p></div>
+</div>
+<section id="layanan">
+<h2 class="section-title">Layanan KlikCuan</h2>
+<p class="subtitle">Semua kebutuhan digital dalam satu tempat.</p>
+<div class="cards">
+<div class="card">
+<div class="emoji">🚀</div>
+<h3>SMM Panel</h3>
+<p>Jelajahi layanan pertumbuhan media sosial seperti followers, likes, dan views.</p>
+</div>
+<div class="card" id="reward">
+<div class="emoji">🎁</div>
+<h3>Reward Task</h3>
+<p>Selesaikan tugas digital yang tersedia dan dapatkan reward sesuai ketentuan.</p>
+</div>
+<div class="card">
+<div class="emoji">💳</div>
+<h3>Reward Wallet</h3>
+<p>Pantau saldo, riwayat transaksi, dan informasi penarikan reward.</p>
+</div>
+<div class="card">
+<div class="emoji">👥</div>
+<h3>Referral</h3>
+<p>Undang teman untuk mengenal platform KlikCuan.</p>
+</div>
+<div class="card">
+<div class="emoji">📊</div>
+<h3>Dashboard</h3>
+<p>Pantau aktivitas dan perkembangan akun melalui satu dashboard.</p>
+</div>
+<div class="card">
+<div class="emoji">🔒</div>
+<h3>Keamanan</h3>
+<p>Pengelolaan akun dan transaksi dirancang dengan memperhatikan keamanan pengguna.</p>
+</div>
+</div>
+</section>
+<section id="tentang">
+<div class="cta" id="daftar">
+<h2>Selamat datang di KlikCuan!</h2>
+<p>Platform digital untuk menghubungkan aktivitas sosial, micro-task, dan reward.</p>
+<a class="btn" href="mailto:admin@klikcuan.com?subject=Informasi%20KlikCuan">Hubungi Kami</a>
+</div>
+</section>
+</main>
+<footer>
+<strong>KlikCuan</strong> © 2026. All Rights Reserved.
+<p style="margin-top:10px">Social Reward Platform Indonesia</p>
+<p style="margin-top:8px;font-size:11px">Platform dalam tahap pengembangan. Fitur saldo dan transaksi belum aktif.</p>
+</footer>
+</body>
+</html>
+
